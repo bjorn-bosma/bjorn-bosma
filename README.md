@@ -11,7 +11,7 @@ I’m not a programmer. I work with Claude Code: I decide what an app should do,
 
 I work with several agents at the same time, and it was hard to see which one needed me. Scott lives in the notch of my Mac, starts tasks in Claude Code and tells me when one is waiting or done.
 
-<img alt="Scott in the notch of a Mac: three tasks are waiting for me, two are working." src="https://raw.githubusercontent.com/bjorn-bosma/bjorn-bosma/HEAD/scott.png" width="100%">
+<img alt="Scott in the notch of a Mac: one task asks me a question, two are working and one is done." src="https://raw.githubusercontent.com/bjorn-bosma/bjorn-bosma/HEAD/scott.png" width="100%">
 
 <sub>Mac app, written in Swift.</sub>
 
