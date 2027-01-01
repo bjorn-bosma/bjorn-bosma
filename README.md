@@ -22,6 +22,12 @@ AI reads the receipts and plain code does the maths. Chris prepares the invoices
 
 <img alt="Three screens of Chris on a phone: a receipt that AI has read, the week so far, and the VAT for this quarter." src="https://raw.githubusercontent.com/bjorn-bosma/bjorn-bosma/HEAD/chris.png" width="100%">
 
+
+
+https://github.com/user-attachments/assets/5c81cae7-0820-47cf-af2d-1bb88a412ff6
+
+
+
 <sub>Web app for phone and laptop, written in TypeScript.</sub>
 
 ### Morris is next
